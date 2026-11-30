@@ -1,2 +1,1 @@
-# libfileedits
-A powerful file editing and manipulator library.
+# libfileedits - A powerful file editor and manipulator C library
